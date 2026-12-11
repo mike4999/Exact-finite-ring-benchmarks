@@ -3,7 +3,7 @@ message: >-
   If you use this software, please cite it using the metadata below,
   and cite the accompanying paper using the preferred-citation entry.
 title: >-
-  Accidental accuracy and vertex corrections in GW: Exact benchmarks for the extended Hubbard model
+  Exact finite-ring benchmarks of static COHSEX for the extended Hubbard model: gap errors, finite-size crossover, and a gap-calibrated self-energy diagnostic
 abstract: >-
   Jupyter notebook implementing exact diagonalization (ED) and
   model-space static GW / COHSEX theory for the half-filled extended
@@ -24,7 +24,7 @@ authors:
 #   - repository-code: your GitHub URL
 #   - url: the Zenodo record URL
 #   - identifiers[0].value: the Zenodo concept DOI (10.5281/zenodo.XXXXXXX)
-repository-code: 'https://github.com/mikeatm/accidental-accuracy'
+repository-code: 'https://github.com/mike4999/Exact-finite-ring-benchmarks'
 url: 'https://zenodo.org/records/REPLACE_ME'
 identifiers:
   - type: doi
